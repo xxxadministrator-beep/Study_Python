@@ -1,0 +1,17 @@
+[project]
+name = "py07-26-08-15"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "'Xu'", email = "xxxadministrator@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+py07-26-08-15 = "py07_26_08_15:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"

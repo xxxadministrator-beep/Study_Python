@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="6f1034e8-6621-4178-8d9b-490321b417b1" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="3EhqgUwV00aywMdR2IMtKXHRYX1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="settings.editor.selected.configurable" value="configurable.group.editor" />
+  </component>
+  <component name="RunManager">
+    <configuration name="02.01" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="py03" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../py03" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../py03/03.01.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.02.01" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6f1034e8-6621-4178-8d9b-490321b417b1" name="Default Changelist" comment="" />
+      <created>1780641259429</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780641259429</updated>
+      <workItem from="1780641260691" duration="205000" />
+      <workItem from="1780641480893" duration="23000" />
+      <workItem from="1780641519835" duration="257000" />
+      <workItem from="1780642306704" duration="264000" />
+      <workItem from="1780804470195" duration="20000" />
+      <workItem from="1782040085641" duration="72000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="2" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="382" y="0" key="#02.01" timestamp="1782040114455">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="382" y="0" key="#02.01/0.0.1536.816@0.0.1536.816" timestamp="1782040114455" />
+    <state x="382" y="0" key="#03.01" timestamp="1782040106555">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="382" y="0" key="#03.01/0.0.1536.816@0.0.1536.816" timestamp="1782040106555" />
+    <state x="219" y="53" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1780641541555">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="219" y="53" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1536.816@0.0.1536.816" timestamp="1780641541555" />
+    <state x="496" y="103" key="FileChooserDialogImpl" timestamp="1780641354908">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="496" y="103" key="FileChooserDialogImpl/0.0.1536.816@0.0.1536.816" timestamp="1780641354908" />
+    <state width="623" height="498" key="SwitcherDM" timestamp="1780641310002">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="623" height="498" key="SwitcherDM/0.0.1536.816@0.0.1536.816" timestamp="1780641310002" />
+    <state x="347" y="-1" key="search.everywhere.popup" timestamp="1780641337762">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="347" y="-1" key="search.everywhere.popup/0.0.1536.816@0.0.1536.816" timestamp="1780641337762" />
+  </component>
+</project>
